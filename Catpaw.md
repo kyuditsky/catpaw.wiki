@@ -43,7 +43,9 @@ Due to the physical size of the RAC10, [Hammond 1455K801BK](https://www.hammfg.c
 
 ### Bode Plot
 
+Vac In+
 ![VacInL](https://github.com/kyuditsky/catpaw/blob/master/images/plot_VacinL.png?raw=true)  
+Vac In-
 ![VacInN](https://github.com/kyuditsky/catpaw/blob/master/images/plot_VacinN.png?raw=true)  
 
 
