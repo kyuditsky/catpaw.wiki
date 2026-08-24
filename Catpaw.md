@@ -1,0 +1,64 @@
+Updated: 08/24/26
+
+# Overview
+
+The Catpaw is designed to specifically interface with a [Beckhoff EP4374-000](https://www.beckhoff.com/en-us/products/i-o/ethercat-box/epxxxx-industrial-housing/ep3xxx-analog-input/ep4374-0002.html).
+
+It accepts an input range of 110-277VAC and outputs a waveform of no more than 10V peak2peak.
+
+## Version 01
+
+Catpaw_rev01 includes an onboard [RAC10-24SK/277](https://g.recomcdn.com/media/Datasheet/pdf/.fNZH1XvY/.t0407127c408a9a98940f/Datasheet-122/RAC10-K_277.pdf) as an integrated power supply. The input voltage supplies the PSU and outputs 24VDC at the female M8 output. This is intended to deliver power to the EP4374 and connected peripherials. A toggle switch disconnects the input voltage from the RAC10 if an external power supply is used to power the Beckhoff System. 
+
+Note that the RAC10 is only capable of delivering 420mA.
+
+
+### Schematic
+
+[![Schematic](https://github.com/kyuditsky/catpaw/blob/master/images/catpaw_scheme_072026.png?raw=true "Catpaw_v01 Schematic")](https://github.com/kyuditsky/catpaw/blob/master/images/catpaw_scheme_072026.png)
+
+
+
+### Layout
+
+[![Layout](https://github.com/kyuditsky/catpaw/blob/master/images/catpaw_pcbnew_route03.png?raw=true "catpaw_v01 Layout")](https://github.com/kyuditsky/catpaw/blob/master/images/catpaw_pcbnew_route03.png)
+
+
+## Specifics
+
+**Input:**  
+110-277VAC via Safety Banana Jacks (Pomona 73099 or equivalent)  
+A slow type SMD [Fuse](https://www.littelfuse.com/assetdocs/littelfuse_fuse_461_datasheet?assetguid=b42f7cb1-53c8-4ff8-98ad-77c9d7629229) is placed between L1 and Pin 2 (VACinL) after the switch. A panel mount LED indicates if the RAC10 is receiving voltage.  
+
+**Output:**  
+24VDC via [M8 Female (A-Coded)](https://www.sameskydevices.com/product/resource/cdm845.pdf), RAC10 outputs to both Us & Up, traces are separated via individual 1n1418 Diodes.   
+Signal Out via [M12 Male (A-coded)](https://www.mouser.com/datasheet/3/59/2/M12A_XXPMMR_SF7003.pdf).  
+
+**Note** the M12 also delivers peripherial power back into the Catpaw via pins 1&3. The 24vdc is denoted on the schematic as VCC+- and supplies powers to the INA826 & LM1458.  
+
+
+
+**Case:**  
+Due to the physical size of the RAC10, [Hammond 1455K801BK](https://www.hammfg.com/files/parts/pdf/1455K801BK.pdf?v=1761317344) in black anodized aluminum was chosen. Its external dimensions are 80 x 78 x 43mm (L x W x H). It is designed to carry a 75 x 79mm PCB with a thickness of 1.6mm.  
+
+### Bode Plot
+
+
+
+
+
+
+# Current Status
+
+08/24/26  
+
+PCBs were delivered via OSHpark, all SMD is installed and tested. See [Bode Plot]().
+
+RAC15-24SK/480 was delivered but due to an oversight, had a larger footprint than anticipated. RAC10-24SK/277 was ordered in its place, as it matches the onboard footprint.  As of 08/20/26 RECOM requires a business account for ordering of their RAC power supplies.  
+
+
+
+
+
+
+
