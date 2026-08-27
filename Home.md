@@ -45,22 +45,25 @@ Due to the physical size of the RAC10, [Hammond 1455K801BK](https://www.hammfg.c
 
 
 ![VacInL](https://github.com/kyuditsky/catpaw/blob/master/images/plot_VacinL.png?raw=true)  
-**<center> Vac In+ </center>**
+<div align="center">
+
+**Vac In+**
+
+</div>
 <br>
 
 ![VacInN](https://github.com/kyuditsky/catpaw/blob/master/images/plot_VacinN.png?raw=true)  
-**<center> Vac In- </center>**
+<div align="center">
+
+**Vac In-**
+
+</div>
 
 
 
 
-# Current Status
 
-08/24/26  
 
-PCBs were delivered via OSHpark, all SMD is installed and tested. See [Bode Plot](https://github.com/kyuditsky/catpaw/wiki/Catpaw#bode-plot).
-
-RAC15-24SK/480 was delivered but due to an oversight, had a larger footprint than anticipated. RAC10-24SK/277 was ordered in its place, as it matches the onboard footprint.  As of 08/20/26 RECOM requires a business account for ordering of their RAC power supplies.  
 
 
 
