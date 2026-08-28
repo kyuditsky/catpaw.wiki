@@ -5,13 +5,13 @@
 
 # Current Status
 
-### 08/24/26  
+## 08/24/26  
 
 PCBs were delivered via OSHpark, all SMD is installed and tested. See [Bode Plot](https://github.com/kyuditsky/catpaw/wiki/Home#bode-plot).
 
 RAC15-24SK/480 was delivered but due to an oversight, had a larger footprint than anticipated. RAC10-24SK/277 was ordered in its place, as it matches the onboard footprint.  As of 08/20/26 RECOM requires a business account for ordering of their RAC power supplies.  
 
-### 08/27/26
+## 08/27/26
 
 The M12 is too far back from the end panel.  
 
@@ -42,8 +42,8 @@ In the meantime, an additional panel nut will be placed between on the rear moun
 This [NM-12-BR](https://www.digikey.com/en/products/detail/sealcon/NM-12-BR/15906277) from Hummel AG, should function as a replacement, as needed in the future.
 <br>
 <br>
-**Case Work**
 
+### Case Work
 The PCB sits in the 2nd slot from the bottom. The space between the inside of the bottom and the bottom of the PCB is 11.8mm.  
 
 PCB thickness: 1.6mm.  
