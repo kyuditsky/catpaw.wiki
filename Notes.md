@@ -13,7 +13,7 @@ RAC15-24SK/480 was delivered but due to an oversight, had a larger footprint tha
 
 ### 08/27/26
 
-Due to an oversight, the M12 is too far back from the end panel.  
+The M12 is too far back from the end panel.  
 
 Amphenol M12 SF7003:  
 - [05PFFR](https://amphenolltw.com/down.php?prod_files=605340)
@@ -58,24 +58,36 @@ bottom of end cap to top of pcb: 14.3mm (actual measured).
 
 **Layout**  
 M8 to bottom: 20.4mm  
-M8 to side: 20.5mm  (add 0.5mm = 21mm)  
+M8 to side: 20.5mm  (add 0.5mm = 21mm)  (21.5) (add 1mm)   
 Drill M8: 10mm (3/8")
 
-M12 to bottom: 22.5mm  
-M12 from side: 20.5mm (add 0.5mm = 21mm)  
+M12 to bottom: 22.5mm  (add 1mm)  
+M12 from side: 20.5mm (add 0.5mm = 21mm)  (21.50)  
 Drill M12: 12mm (1/2"). 
 
 Banana Jacks to bottom: 21.5mm.  
-Red to side = 37.5mm+0.5mm = 38mm  
-Blk to side = 20.5mm+0.5mm = 21mm  
+Red to side = 37.5mm+0.5mm = 38mm (39)  (-0.5mm)  
+Blk to side = 20.5mm+0.5mm = 21mm  (22.4)  (+0.5mm)  
 Drill: 7/16"
 
 LED to bottom = 21.5mm  
-LED to side: 8mm
+LED to side: 8.8mm
 Drill: 1/4"   
 
 Switch to bottom: 19.5mm  
-Switch to side: 15.5mm  
+Switch to side: 15.5mm  (16.4) (add 1.5mm) 
 Drill: 1/4"
+
+Drill plot was derived from Kicad placements as well as cross checked with the physical device. Marks were made with digital calipers, and double checked against the device, adjusted as necessary.
+
+Center punch marks were made with a scratch awl and small mallet. They will be drilled out with a 1/16" bit, sized up to 3/32", to 1/8", then sized further with a step-bit.
+
+Rev01 Final drill sizes:  
+LED....1/4"  
+Bananajack....1/2"  
+Switch....5/16" (shifting hole might fix)  
+M8....7/16"  
+M12....17/32"  
+
 
 
