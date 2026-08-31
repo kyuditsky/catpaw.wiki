@@ -89,5 +89,59 @@ Switch....5/16" (shifting hole might fix)
 M8....7/16"  
 M12....17/32"  
 
+## 08/31/26
+
+Powered catpaw via 120vAC  
+
+24vDC measured between m8Up & m8gnd  
+Confirmed switch cuts power to M8 connector  
+
+Apparent now that LED will **not** light if catpaw is not powered via M8 or internally bridged with jumpers, regardless of switch position  
+While it is not crucial, it is not the best indicator of live voltage in the box.  
+Nor was it ever, as it's main use was to provide a visual if the RAC PSU was powered.  
+But this is an instance of the PSU being powered, and the LED not being lit.  
+
+While jumping the test points to bypass the M8 connector (and beckhoff), LED will light when switch is in RAC powered position.  
+Note the polarity is reversed from expected. -7.8V measured across the LED pads. Assume incorrect calculations.  
+
+> **NOTE:** The LED will always light when the catpaw is receiving power via the M8, regardless if the input voltage is supplying power to the RAC10 PSU.
+
+Consider the alternatives for LED illumination:
+- lit only when VAC is present at bananajacks
+- lit only when RAC is powered
+- lit whenever CATPAW is powered (rev01 configuration)
+
+Rudimentary testing with 120vAC gives 0.8Vac on the m12 output  
+with 0Vac throughput when the RAC10 is unpowered.
+
+### Waveforms
+
+
+
+![120vAC_10kload](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/catpaw120vac_10kload02.png?raw=true_)
+
+<div align="center">
+
+**120VAC - 10k Load**
+
+</div>
+
+![12vAC_10kload_nopower](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/catpaw120vac_10kload_nopower03.png?raw=true)
+
+<div align="center">
+
+**120VAC - 10k Load, no Catpaw power**
+
+</div>
+
+# Rev01 Build Conclusions:
+
+updated: 8/31/26  
+
+- M12 setback should be 4.5mm
+- LED voltage divider needs reexamined
+- LED behavior needs reconsidered
+- VCC & VEE test points footprints should be 2.54mm header pitched (and/or dip switches installed)
+
 
 

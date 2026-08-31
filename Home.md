@@ -8,7 +8,7 @@ It accepts an input range of 110-277VAC and outputs a waveform of no more than 1
 
 ## Version 01
 
-Catpaw_rev01 includes an onboard [RAC10-24SK/277](https://g.recomcdn.com/media/Datasheet/pdf/.fNZH1XvY/.t0407127c408a9a98940f/Datasheet-122/RAC10-K_277.pdf) as an integrated power supply. The input voltage supplies the PSU and outputs 24VDC at the female M8 output. This is intended to deliver power to the EP4374 and connected peripherials. A toggle switch disconnects the input voltage from the RAC10 if an external power supply is used to power the Beckhoff System. 
+Catpaw_rev01 includes an onboard [RAC10-24SK/277](https://g.recomcdn.com/media/Datasheet/pdf/.fNZH1XvY/.t0407127c408a9a98940f/Datasheet-122/RAC10-K_277.pdf) as an integrated power supply. The input voltage supplies the PSU and outputs 24VDC at the female M8 output. This is intended to deliver power to the EP4374 and connected peripherials. A toggle switch disconnects the input voltage from the RAC10 if an external power supply is used to power the Beckhoff System. Two 1N5819 diodes are placed at the M8 output (Up & Us) to prevent accidental backpower to the PSU from other modules.
 
 Note that the RAC10 is only capable of delivering 420mA.
 
