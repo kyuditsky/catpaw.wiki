@@ -117,6 +117,13 @@ with 0Vac throughput when the RAC10 is unpowered.
 ### Waveforms
 
 
+![5v_waveform1](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/scope_waveform02.png?raw=true)
+
+<div align="center">
+
+**Digilent Waveform1 - 5v sine**
+
+</div>
 
 ![120vAC_10kload](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/catpaw120vac_10kload02.png?raw=true_)
 
@@ -133,6 +140,25 @@ with 0Vac throughput when the RAC10 is unpowered.
 **120VAC - 10k Load, no Catpaw power**
 
 </div>
+
+Waveforms is heavily distorted. I dont have a good way to view the incoming signal.  
+Wondering if its got something to do with ground. Thoughts might also point to an overloaded INA826 input.
+
+---
+
+Dug out an old dad_bod board to attenuate and view the incoming 120vac. 
+
+![dadbod_120vac](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/dadbod_120vac01.png?raw=true)
+
+<div align="center">
+
+**dad_bod - 120vac**
+
+</div>
+
+---
+
+Plan to measure each point in the divider chain.
 
 # Rev01 Build Conclusions:
 
