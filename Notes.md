@@ -146,7 +146,7 @@ Wondering if its got something to do with ground. Thoughts might also point to a
 
 ---
 
-Dug out an old dad_bod board to attenuate and view the incoming 120vac. 
+Dug out a dad_bod board to attenuate and view the incoming 120vac. 
 
 ![dadbod_120vac](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/dadbod_120vac01.png?raw=true)
 
@@ -160,6 +160,36 @@ Dug out an old dad_bod board to attenuate and view the incoming 120vac.
 
 Plan to measure each point in the divider chain.
 
+---
+
+Experiement: Passing 120vac house power through the dad_bod, out into the catpaw, to see if signal distorts.  
+dad_bod out will be ~5V sine wave,  
+similar to the output of the digilent waveform1 (which passed just fine)  
+
+![120vac thru dadbod into catpaw]()
+
+<div align="center">
+
+**dad_bod into catpaw - 120vac**
+
+</div>
+
+---
+Confirmed input resistance: 
+- three 1M series resistors
+- one 10k resistor
+- one 60.4k parallel resistor
+
+Voltage drop across each series resistor (PSU Unpowered):  
+- 18.7vac  
+
+Voltage drop across each series resistor (PSU Powered):
+- ~38vac Line side
+- ~1.2vac Neutral Side
+
+>Note: When PSU is powered on, voltage between R1-R3 (Line side resistors) is 122vac
+
+
 # Rev01 Build Conclusions:
 
 updated: 8/31/26  
@@ -168,6 +198,7 @@ updated: 8/31/26
 - LED voltage divider needs reexamined
 - LED behavior needs reconsidered
 - VCC & VEE test points footprints should be 2.54mm header pitched (and/or dip switches installed)
-
+- INA826 gain should be able to be G=1, by omitting Rg
+- Input Bias Current Return Path, 47kOhm from either input leg to gnd
 
 
