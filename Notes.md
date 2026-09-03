@@ -166,7 +166,7 @@ Experiement: Passing 120vac house power through the dad_bod, out into the catpaw
 dad_bod out will be ~5V sine wave,  
 similar to the output of the digilent waveform1 (which passed just fine)  
 
-![120vac thru dadbod into catpaw]()
+![120vac thru dadbod into catpaw](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/dadbod120v_into_catpaw01.png?raw=true)
 
 <div align="center">
 
@@ -180,25 +180,47 @@ Confirmed input resistance:
 - one 10k resistor
 - one 60.4k parallel resistor
 
-Voltage drop across each series resistor (PSU Unpowered):  
+Voltage drop across each series resistor (PSU On or Off):  
 - 18.7vac  
 
-Voltage drop across each series resistor (PSU Powered):
+Voltage drop across each series resistor (Riden Connected via VCC/VEE but unpowered):
 - ~38vac Line side
 - ~1.2vac Neutral Side
 
->Note: When PSU is powered on, voltage between R1-R3 (Line side resistors) is 122vac
+>Note: When riden is connected but unpowered, voltage between R1-R3 (Line side resistors) is 122vac  
 
+Thought i had found an issue there, but riden wasn't meant to be connected for this measurement. Still odd.
+
+Flipped the switch to turn the PSU off, but powered the riden at VCC/VEE  
+Voltage Drop:  
+- 35vac Line Side
+- 3.5vac Neutral Side
+
+## 09/03/26
+
+progress is happening
+
+After re-reading the [INA826 datasheet](https://www.ti.com/lit/ds/symlink/ina826.pdf) (as well as no longer reading the INA821 datasheet) we focused on sections 8.3.4-8.3.7. This led to double checking all of the power rails and reconfirming GND ref and dual supply setup of the amplifiers. 
+
+Section 8.3.6 discusses Input Bias Current Return Paths. A set of 1k THT resisters were patched into either side of R7 and tied to GND. This parallel configuration effectively bypassed the 60.4K R7 resistor and created a divider of 3000:1. A waveform was measured on the output matching our input sine wave with a peak2peak of 115mV. The 1k resisters were then swapped to a pair of ~30k THT resistors and R7 was depopulated. The resulting waveform is follows:
+
+![30k Return Path](https://github.com/kyuditsky/catpaw/blob/master/images/scopetestv01/catpaw_input60kreturnpath01.png?raw=true)
+
+<div align="center">
+
+**Success**
+
+</div>
 
 # Rev01 Build Conclusions:
 
-updated: 8/31/26  
+updated: 09/03/26  
 
 - M12 setback should be 4.5mm
 - LED voltage divider needs reexamined
 - LED behavior needs reconsidered
 - VCC & VEE test points footprints should be 2.54mm header pitched (and/or dip switches installed)
 - INA826 gain should be able to be G=1, by omitting Rg
-- Input Bias Current Return Path, 47kOhm from either input leg to gnd
-
+- Input Bias Current Return Path, replace R7 with two 30kOhm from either input leg to gnd
+- Input capacitors to smooth HF noise
 
