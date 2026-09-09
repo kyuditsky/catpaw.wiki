@@ -223,4 +223,6 @@ updated: 09/03/26
 - INA826 gain should be able to be G=1, by omitting Rg
 - Input Bias Current Return Path, replace R7 with two 30kOhm from either input leg to gnd
 - Input capacitors to smooth HF noise
+- Omit Rg for Gain = 1 (confirm in practice)
+
 
