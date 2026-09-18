@@ -8,7 +8,7 @@ It accepts an input range of 110-277VAC and outputs a waveform of no more than 1
 
 # [Version 1.0](https://github.com/kyuditsky/catpaw/wiki/rev1-0)
 
-Catpaw_rev01 includes an onboard [RAC10-24SK/277](https://g.recomcdn.com/media/Datasheet/pdf/.fNZH1XvY/.t0407127c408a9a98940f/Datasheet-122/RAC10-K_277.pdf) as an integrated power supply. The input voltage supplies the PSU and outputs 24VDC at the female M8 output. This is intended to deliver power to the EP4374 and connected peripherials. A toggle switch disconnects the input voltage from the RAC10 if an external power supply is used to power the Beckhoff System. Two 1N5819 diodes are placed at the M8 output (Up & Us) to prevent accidental backpower to the PSU from other modules.
+Catpaw_rev01 includes an onboard [RAC10-24SK/277](https://g.recomcdn.com/media/Datasheet/pdf/.fNZH1XvY/.t0407127c408a9a98940f/Datasheet-122/RAC10-K_277.pdf) as an integrated power supply. The input voltage supplies the PSU and outputs 24VDC at the female M8 output. This is intended to deliver power to the EP4374 and it's connected peripherials. A toggle switch disconnects the input voltage from the RAC10 if an external power supply is used to power the Beckhoff System. Two 1N5819 diodes are placed at the M8 output (Up & Us) to prevent accidental backpower to the PSU from other modules.
 
 Note that the RAC10 is only capable of delivering 420mA.
 
@@ -83,7 +83,7 @@ Due to the physical size of the RAC10, [Hammond 1455K801BK](https://www.hammfg.c
 
 Take what was learned in building out the initial configuration of catpaw and correct mishaps. Plan to reuse the fitted and drill case from rev1.0. Main fixes include input current return path resistors, m12 setback, input capacitor footprints & output filter.
 
-Once a finished catpaw rev1.1 is delivered, plan to abandon this form factor for now. Focus attention on a smaller case footprint of [Hammond 1455D801BK](https://www.mouser.com/datasheet/3/222/1/1455.pdf) without an onboard PSU as well as a DIN rail PCB mounted in a [Phoenix Contact ME IO-Slim Housing](https://www.phoenixcontact.com/en-sk/products/electronics-housings/din-rail-housings/me-ioslim-multifunctional-housings) with terminal blocks.
+Once a finished catpaw rev1.1 is delivered, plan to set aside this form factor for now. Focus attention on a smaller case footprint of [Hammond 1455D801BK](https://www.mouser.com/datasheet/3/222/1/1455.pdf) without an onboard PSU as well as a DIN rail PCB mounted in a [Phoenix Contact ME IO-Slim Housing](https://www.phoenixcontact.com/en-sk/products/electronics-housings/din-rail-housings/me-ioslim-multifunctional-housings) with terminal blocks.
 
 
 

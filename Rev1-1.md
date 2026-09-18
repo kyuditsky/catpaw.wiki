@@ -23,3 +23,30 @@ Previous Conclusions from Rev1.0
 - Input capacitors to smooth HF noise
 - Omit Rg for Gain = 1 (confirm in practice)
 
+### 09/14/26
+
+The Voltage at the LED was measured at -7.6V, this made it so the LED had to be installed with reverse polarity. Suspected something was up with the Rakout+- input. Voltage divider was expected to deliver 4.2Vdc to the LED. The main reason for the buffer was the use of the LM1458 for the GND reference, which we have on hand, and is a Dual Op-Amp.
+
+Drew the LED divider section in [CircuitLab](https://www.circuitlab.com/editor/#)
+
+![updated led driver](https://github.com/kyuditsky/catpaw/blob/master/images/led_Divider.png?raw=true)
+
+<div align="center">
+
+**Updated LED Driver schematic**
+
+</div>
+
+Replacing Rakout- with GND provided the expected result. 
+
+After breadboarding, consider adjusting R2 from 1k-4.7k (2.2K nom) as needed.
+
+___
+
+###  09/16/26
+
+Getting together the rev1.1 PCBs for order.
+
+
+
+
