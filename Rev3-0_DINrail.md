@@ -1,7 +1,7 @@
 
 # DIN Rail Version - Catpaw
 
-## Phoenix Contact ME-IO Slim housing
+# ME-IO-Slim housing
 
 ### CPU Module
 
@@ -66,17 +66,17 @@ ME-IO-S 24 FE CONTACT SMT - Functional ground contact - 1699487
 ME-IO-S BUS8-9005 - Bus connector - 1569885
 
 
-## ME-IO 18,8
+# ME-IO 18,8
 
 ME-IO 18,8-SKT-10U-32-TBUS-7035 - Housing set - 1457074
 
 18mm wide, single DIN space, Complete housing set  
 digikey: 277-1457074-ND (55.40)  
 
-> HSCH 2,5-2U/ 8 9005 - PCB header - 2201789 (2@4pos)
-> HSCP-SP 2,5-1U4-7035 - PCB connector - 2201780 (4 pos)
-> HSCP-SP 1,5-1U6-7035 - PCB connector - 2202234 (6 pos)
-> see [phoenix contact](https://www.phoenixcontact.com/en-sk/products/electronics-housings/me-io-multifunctional-housings?ps=40&p=2) for more options
+* HSCH 2,5-2U/ 8 9005 - PCB header - 2201789 (2@4pos)
+* HSCP-SP 2,5-1U4-7035 - PCB connector - 2201780 (4 pos)
+* HSCP-SP 1,5-1U6-7035 - PCB connector - 2202234 (6 pos)
+* see [phoenix contact](https://www.phoenixcontact.com/en-sk/products/electronics-housings/me-io-multifunctional-housings?ps=40&p=2) for more options
 
 Utilizes a base housing with din rail clips  
 PCB stands perpendicular to the din rail and slides into slots in the housing
