@@ -48,5 +48,32 @@ ___
 Getting together the rev1.1 PCBs for order.
 
 
+### 12/21/26
 
+Built fatpaw rev1.1
+
+Testing fatpaw rev1.1
+
+LED functions in correct orientation: 3.83v across termials (4.2v expected)
+>Future note: LED should indicate 24vdc at the m8
+
+<br>
+
+120VAC input equals 3.44VAC output at the M12. Waveform is good.
+
+11.75VDC from VCC to GND  
+-11.83VDC from VEE to GND  
+23.57VDC from VCC to VEE     (24V expected)
+
+255mV drop across D2 (Up Peripheral, VCC for active fatpaw load)
+-10.4Vdc drop across D1 (Us Control, open load, should correct when connected)
+
+
+![fatpaw rev1.1](https://github.com/kyuditsky/catpaw/blob/master/images/fatpaw_rev11_120vacin.png?raw=true)
+
+<div align="center">
+
+**Fatpaw Rev1.1 Output Waveform: 120VAC in**
+
+</div>
 

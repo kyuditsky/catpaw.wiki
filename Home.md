@@ -12,6 +12,8 @@ Catpaw_rev01 includes an onboard [RAC10-24SK/277](https://g.recomcdn.com/media/D
 
 Note that the RAC10 is only capable of delivering 420mA.
 
+[INA826 datasheet](https://www.ti.com/lit/ds/symlink/ina826.pdf)
+
 
 
 
