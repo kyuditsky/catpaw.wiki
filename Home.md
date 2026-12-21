@@ -2,6 +2,8 @@ Updated: 08/28/26
 
 # Overview
 
+[View Repository](https://github.com/kyuditsky/catpaw)
+
 The Catpaw is designed to specifically interface with a [Beckhoff EP4374-000](https://www.beckhoff.com/en-us/products/i-o/ethercat-box/epxxxx-industrial-housing/ep3xxx-analog-input/ep4374-0002.html).
 
 It accepts an input range of 110-277VAC and outputs a waveform of no more than 10V peak2peak.
