@@ -65,7 +65,7 @@ LED functions in correct orientation: 3.83v across termials (4.2v expected)
 -11.83VDC from VEE to GND  
 23.57VDC from VCC to VEE     (24V expected)
 
-255mV drop across D2 (Up Peripheral, VCC for active fatpaw load)
+255mV drop across D2 (Up Peripheral, VCC for active fatpaw load)  
 -10.4Vdc drop across D1 (Us Control, open load, should correct when connected)
 
 
